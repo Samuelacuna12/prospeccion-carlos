@@ -19,6 +19,17 @@ Confirma con Carlos o con el titular autorizado qué datos se pueden usar y cuá
 
 Personas de **28 a 55 años**, de cualquier género, con formación técnica, tecnológica, profesional, de especialización o maestría. Prioriza **Bucaramanga** para el arranque. En Colombia, considera Bogotá, Medellín, Cali, Barranquilla, Cartagena y Pereira. Considera México, Brasil y otros mercados de Latinoamérica cuando el piloto incluya el país y allí esté habilitada la operación. Trabaja en español para este piloto.
 
+Aplica el rango base junto con los filtros vigentes de cada red. En todos los canales, verifica la afinidad empresarial y el territorio operativo de Ruta 97.
+
+| Red | Público para Ruta 97 |
+| --- | --- |
+| LinkedIn | Personas de 28 a 55 años. |
+| Instagram | Personas de 28 a 40 años. |
+| Facebook | Personas de 28 a 30 años. |
+| TikTok | Hombres de 28 a 40 años. |
+
+Deja pendiente la edad o, cuando corresponda, el género si falta evidencia explícita. Verifica los criterios antes de dar el perfil por calificado para ese canal.
+
 | Qué buscar | Ejemplos para investigar |
 | --- | --- |
 | Experiencia comercial, financiera y de liderazgo | Ejecutivo bancario o comercial, asesor financiero, gerente comercial, administrador de empresas, negociador internacional, asesor inmobiliario o de seguros, líder de equipos, visitador médico, especialista en marketing. |
