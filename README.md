@@ -9,6 +9,6 @@ Skill portable de Codex basada en **Prospector Inteligente Ruta 97** para Carlos
 
 > Usa $prospeccion-carlos en borrador. Una asesora comercial ficticia de Bucaramanga publicó que está explorando un negocio paralelo. Registra los criterios sustentados, deja pendientes los demás y redacta una apertura para revisión.
 
-Configura las cuentas de LinkedIn, Instagram, Facebook y TikTok, el registro privado y el planificador en el entorno remoto cuando corresponda. Conserva credenciales y datos de prospectos fuera del repositorio. La aprobación de un mensaje y la capacidad permitida del canal se comprueban antes de enviarlo. Con número y permiso específico para esa reunión, el agente entrega el contexto y detiene sus seguimientos. La coordinación de la cita, las llamadas y el Zoom quedan a cargo del equipo humano.
+Configura las cuentas de LinkedIn, Instagram, Facebook y TikTok, el registro privado y el planificador en el entorno remoto cuando corresponda. Conserva credenciales y datos de prospectos fuera del repositorio. Comprueba la aprobación del mensaje y la capacidad permitida del canal antes de enviarlo. Con número voluntario y permiso específico para esa reunión, el agente entrega el contexto por escrito y detiene sus seguimientos. El equipo humano coordina la cita y el Zoom.
 
-Consulta [el perfil Ruta 97](references/ruta-97.md), [la calificación](references/calificacion.md), [los mensajes](references/mensajes.md) y [las vías de contacto](references/canales.md).
+Consulta la [guía común de operación](references/operacion.md) y las [vías de contacto](references/canales.md). Para Carlos, revisa [el perfil Ruta 97](references/ruta-97.md), [la calificación](references/calificacion.md) y [los mensajes y la cadencia](references/mensajes.md).

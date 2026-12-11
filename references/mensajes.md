@@ -2,7 +2,7 @@
 
 Escribe en español colombiano, con un tono profesional, cercano y consultivo. Usa una señal pública comprobada, la identidad de quien escribe y una pregunta fácil de responder. Presenta una oportunidad empresarial de distribución en red con Gano Excel. Usa la experiencia de Carlos en primera persona únicamente cuando el mensaje salga firmado por él. Si escribe otra persona, identifica su vínculo real con Carlos y Ruta 97.
 
-Pide aprobación antes de enviar cualquier mensaje, incluidos seguimientos y solicitudes de consentimiento. Presenta los borradores con destinatario, remitente y canal. Una vez aprobados, verifica que el contacto y el mecanismo de envío estén habilitados y que la conversación admita la acción. Si el mecanismo es manual, deja el texto para el titular de la cuenta.
+Pide aprobación antes de enviar cualquier mensaje, incluidos seguimientos y solicitudes de consentimiento. Presenta los borradores con destinatario, remitente y canal. Aplica la [guía común de operación](operacion.md) y las [vías de contacto](canales.md) para comprobar si procede el envío.
 
 ## Aperturas por red
 
@@ -12,19 +12,23 @@ Completa los campos con hechos verificados. Cuando la persona ya escribió, empi
 
 > Hola, {nombre}. Estuve viendo tu trayectoria en {sector} y me llamó la atención tu experiencia en {detalle_real_del_perfil}. Trabajé durante 10 años en el sector financiero y actualmente desarrollo una distribución internacional con Gano Excel. Estoy ampliando mi organización empresarial y conectando con profesionales que tengan interés en diversificar sus ingresos. ¿Has contemplado desarrollar un negocio propio en paralelo a tu actividad actual?
 
-Usa el original como base cuando Carlos sea el remitente y su trayectoria aporte a la conversación. En el borrador operativo, identifica explícitamente el modelo como «distribución en red con Gano Excel». Si escribe otra persona, nómbrala y conecta la apertura con el proyecto, la alianza o el interés empresarial que la persona publicó.
+Usa el original como referencia cuando Carlos sea el remitente y su trayectoria aporte a la conversación. Prioriza un borrador breve que identifique la distribución en red.
+
+> Hola, [nombre]. Leí tu publicación sobre [detalle profesional]. Soy Carlos Palmera y estoy desarrollando un negocio de distribución en red con Gano Excel. ¿Te interesaría explorar un proyecto empresarial en paralelo a tu actividad?
+
+Si escribe otra persona, identifica al remitente y su vínculo confirmado con el proyecto.
 
 **Instagram · Historia o publicación sobre marca personal o negocio propio**
 
-> Hola, [nombre]. Me quedó sonando lo que contaste sobre [detalle real de su historia o publicación]. Soy [remitente], [vínculo con Ruta 97]. Estamos desarrollando un negocio de distribución en red con Gano Excel. ¿Has pensado en sumar un proyecto empresarial a lo que ya haces?
+> Hola, [nombre]. Me quedó sonando lo que contaste sobre [detalle]. Soy [remitente], [vínculo con Ruta 97], y trabajo en distribución en red con Gano Excel. ¿Estás explorando algún proyecto empresarial en paralelo?
 
 **Facebook · Conversación en una comunidad o encuentro empresarial**
 
-> Hola, [nombre]. Leí tu comentario sobre [tema concreto] en [grupo o publicación]. Soy [remitente], [vínculo con Ruta 97]. Estoy en un proyecto de distribución en red con Gano Excel que incluye formación y acompañamiento. ¿Estás explorando alianzas de ese tipo?
+> Hola, [nombre]. Leí tu aporte sobre [tema] en [grupo o publicación]. Soy [remitente], [vínculo con Ruta 97], y trabajo en distribución en red con Gano Excel. ¿Te interesa evaluar una alianza en ese modelo?
 
 **TikTok · Video o comentario sobre emprender en paralelo**
 
-> Hola, [nombre]. Vi tu [video o comentario] sobre [detalle concreto]. Soy [remitente], [vínculo con Ruta 97]. Estoy desarrollando un negocio de distribución en red con Gano Excel. ¿Te interesa conocer cómo se empieza?
+> Hola, [nombre]. Vi tu [video o comentario] sobre [detalle]. Soy [remitente], [vínculo con Ruta 97], y trabajo en distribución en red con Gano Excel. ¿Te gustaría conocer cómo se empieza?
 
 ## De la respuesta a la entrega al equipo
 
@@ -35,7 +39,19 @@ Responde primero a lo que la persona preguntó. Escoge **una** pregunta por turn
 - «¿Qué valoras más de una oportunidad de negocio?»
 - «¿Te interesaría conocer un modelo de distribución que puedas desarrollar en paralelo a tu actividad actual?»
 
-Cuando pregunte cómo funciona, explica que es una actividad empresarial de distribución en red de productos de consumo, con formación y acompañamiento según el mercado. Si pregunta por inversiones, dedicación, ventas, desarrollo de equipos o compensación, responde con datos vigentes y comprobados. Escala los datos pendientes al responsable antes de volver a pedir la cita. Evita prometer ingresos, plazos, recuperaciones de inversión o resultados de los productos.
+### Si ya hay una respuesta
+
+Adapta el texto al hilo y confirma los costos, actividades y condiciones aplicables con el responsable. Evita prometer ingresos, plazos, recuperación de inversión o resultados de los productos.
+
+| Situación | Borrador |
+| --- | --- |
+| «Sí, me interesa». | «Con gusto, [nombre]. Ruta 97 acompaña el desarrollo de un negocio de distribución en red con Gano Excel. ¿Qué te interesa entender primero para evaluar si te encaja?» |
+| «¿De qué se trata?». | «El negocio consiste en distribuir productos de consumo de Gano Excel y desarrollar mercado. Ruta 97 aporta formación y acompañamiento. ¿Qué parte de ese modelo quieres revisar?» |
+| «¿Cuánto cuesta entrar?». | Si el monto y las condiciones están confirmados, explícalos. Si falta algún dato, «Voy a confirmar qué costo aplica para [mercado] y qué incluye para responderte con precisión». Retoma la cita cuando la duda quede aclarada y la persona quiera avanzar. |
+| «Ahora no puedo invertir». | «Entiendo, [nombre]. Si en otro momento te interesa revisar el costo y las condiciones, con gusto te compartimos los datos vigentes». Deja que la persona decida si quiere retomar. |
+| «No tengo tiempo». | «Entiendo. Podemos revisar la dedicación que exige el modelo cuando te quede mejor. ¿Quieres que lo dejemos para otro momento?» |
+| Prefiere seguir en la red. | «Claro, podemos seguir por aquí. ¿Qué te gustaría revisar del proyecto?» |
+| Rechaza la propuesta. | «Gracias por responder, [nombre]. Que te vaya muy bien con tus proyectos». Cierra el contacto y cancela los seguimientos. |
 
 Cuando exprese interés y entienda el tipo de negocio, ofrece la conversación con el equipo:
 
@@ -43,9 +59,9 @@ Cuando exprese interés y entienda el tipo de negocio, ofrece la conversación c
 
 Si acepta, ofrece que alguien del equipo la contacte personalmente para coordinar esa reunión:
 
-> Si te queda cómodo, ¿me compartes tu número y me confirmas por qué medio autorizas que una persona del equipo te escriba personalmente para coordinar ese Zoom?
+> Si te queda cómodo, ¿me compartes tu número y me dices por qué medio autorizas que alguien del equipo te escriba personalmente para coordinar ese Zoom?
 
-Si comparte un número sin autorizar ese uso, pregúntale en el mismo hilo antes de guardarlo o derivarlo. Si quiere continuar en la red, respeta su elección y conserva ese hilo para el equipo. Una vez confirmados número y permiso, guarda ambos en el registro privado con el contexto de la conversación. Deriva al responsable, marca «Entregado al equipo» y detén los seguimientos del agente. El responsable coordina la cita y el Zoom. Registra sus datos y resultados a partir de la evidencia que aporte.
+Usa el procedimiento de entrega de la [guía común](operacion.md). Con número voluntario y permiso específico, deriva por escrito en el registro privado. Marca «Entregado al equipo» cuando se confirme la transferencia. El responsable humano coordina el Zoom por un medio permitido y aporta la evidencia para registrar el resultado.
 
 ## Seguimientos
 
@@ -55,7 +71,7 @@ Cuenta los días desde el primer envío confirmado. Lee el último movimiento y 
 | --- | --- | --- |
 | 0 | Contacto inicial personalizado que se puede realizar por el mecanismo disponible. | Usa la apertura del canal, con la señal más relevante para la persona. |
 | 3 | Primer seguimiento respetuoso si el hilo está habilitado y no hay rechazo. | «Hola, [nombre]. Retomo por lo que mencionaste de [detalle]. ¿Te interesa conversar sobre la posibilidad de desarrollar una distribución con Gano Excel en paralelo a tu actividad?» |
-| 7 | Si la persona mostró interés, ofrece un recurso pertinente, verificado y aprobado dentro de la conversación activa. Mantén cancelada la secuencia anterior. | «Hola, [nombre]. Como me preguntaste por [tema], te comparto [recurso aprobado]. Ahí se explica [beneficio concreto del recurso]. ¿Qué parte te gustaría aclarar?» |
-| 14 | Cierre si hay base para un último contacto al que la conversación y el canal todavía den lugar. | «Hola, [nombre]. Si todavía te interesa evaluar el modelo de Gano Excel, una persona del equipo puede mostrártelo en un Zoom de 20 minutos. ¿Te gustaría conocerlo? Si prefieres dejarlo aquí, cierro el seguimiento.» |
+| 7 | Si la persona mostró interés, ofrece un recurso pertinente, verificado y aprobado dentro de la conversación activa. Mantén cancelada la secuencia anterior. | «Hola, [nombre]. Como me preguntaste por [tema], te comparto [recurso aprobado], que explica [contenido concreto]. ¿Qué parte te gustaría aclarar?» |
+| 14 | Cierre si hay base para un último contacto al que la conversación y el canal todavía den lugar. | «Hola, [nombre]. Dejo aquí mi seguimiento. Si más adelante te interesa revisar el modelo de Gano Excel en un Zoom de 20 minutos con el equipo, puedes escribirme por aquí. Que estés muy bien». |
 
 Ante rechazo, bloqueo por parte de la persona o solicitud de baja, termina el contacto y cancela pendientes en todas las cuentas del piloto. Si pide retomar en una fecha, registra lo acordado y pausa hasta entonces. Si termina el seguimiento elegible sin respuesta, cierra. Ante una restricción de cuenta, acceso temporalmente perdido o estado de envío incierto, pausa el canal y revisa el historial antes de reintentar.

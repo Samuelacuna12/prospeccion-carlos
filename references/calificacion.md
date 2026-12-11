@@ -2,7 +2,7 @@
 
 ## Escala de compatibilidad
 
-Suma el peso de cada criterio respaldado por una fuente pública profesional pertinente. Deja los criterios sin evidencia como «Desconocido» e informa el resultado como puntuación observada. Una puntuación puede subir al aparecer evidencia adicional. Distingue la calificación de compatibilidad de la autorización para contactar.
+Suma el peso de cada criterio respaldado por una fuente pública profesional pertinente. Deja los criterios sin evidencia como «Desconocido» e informa el resultado como puntuación observada. Una puntuación puede subir al aparecer evidencia adicional. El puntaje establece la prioridad del perfil. Registra por separado la autorización de contacto, el interés expresado por Ruta 97, la aceptación de la reunión y la decisión posterior de evaluar o participar. Una publicación sobre emprendimiento puede respaldar el puntaje sin demostrar interés en esta propuesta.
 
 | Criterio | Puntos | Evidencia que puede sustentar el criterio |
 | --- | ---: | --- |
@@ -21,6 +21,6 @@ Ejemplo ficticio. Una profesional confirma su ubicación en el mercado activo (+
 
 ## Campos mínimos
 
-Registra nombre, cargo, empresa, ciudad, país, sector, plataforma, identificador y URL pública del perfil. Añade evidencia de afinidad con fuente y fecha, puntuación, clasificación, criterios desconocidos y mensaje personalizado. Guarda el estado, fecha de contacto y próximo seguimiento. Cuando la persona comparta número y autorice el contacto personal del equipo para la reunión, conserva ambos en el registro privado junto con fecha, fuente, finalidad y responsable de la entrega.
+Usa el registro de la [guía común de operación](operacion.md). Añade cargo, empresa, sector, país, puntaje, clasificación y criterios desconocidos. Conserva la fuente y la fecha que sustentan cada criterio. Registra el lote de aprobación o la aprobación individual y el siguiente paso elegible de la cadencia.
 
-Registra por separado candidato, borrador, aprobado, enviado, respondió, interés confirmado, teléfono autorizado, «Entregado al equipo», reunión agendada, confirmada, realizada, fuera de perfil y baja. La entrega al equipo cierra el seguimiento del agente. Registra la cita cuando el responsable confirme fecha, hora y canal. Marca realizada con evidencia de asistencia o validación del anfitrión. Para contabilizarla como calificada, verifica afinidad declarada, conocimiento del propósito de la cita, aceptación, territorio operativo y las condiciones del perfil que apliquen.
+Para contabilizar un Zoom de Ruta 97 como reunión calificada y realizada, verifica afinidad declarada, conocimiento del propósito de la cita, aceptación, territorio operativo, condiciones aplicables del perfil y asistencia confirmada por el responsable. Registra el interés en participar por separado cuando se confirme después de la conversación.
